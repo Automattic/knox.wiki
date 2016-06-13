@@ -7,3 +7,12 @@ client.putFile(filePath, newFileName, headers, function(err, res) {
     }
 });
 ```
+
+Sample headers, `x-amz-acl` is the aws view permissions for this file.
+
+```js
+var headers = {
+    'Content-Type': 'application/pdf',
+    'x-amz-acl': 'public-read'
+  };
+```
